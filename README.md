@@ -22,4 +22,5 @@ npm run lint
 
 ### Customize configuration
 See [Configuration Reference](https://cli.vuejs.org/config/).
-"# inouehinano0814" 
+"# Inoue13" 
+"# inouekadai0814" 
